@@ -5,7 +5,7 @@ The goal is to generate synthetic images to augment small training datasets and 
 
 ---
 
-## 🩺 Dataset & Task
+##  Dataset & Task
 
 * **Dataset**: BreastMNIST v2
 
@@ -25,7 +25,7 @@ The goal is to generate synthetic images to augment small training datasets and 
 
 ---
 
-## ⚛️ Hybrid Quantum GAN
+##  Hybrid Quantum GAN
 
 ### Quantum Generator
 
@@ -52,7 +52,7 @@ The goal is to generate synthetic images to augment small training datasets and 
 
 ---
 
-## 📊 Comparative Study
+##  Comparative Study
 
 | Condition | Accuracy | AUC   |
 | --------- | -------- | ----- |
@@ -75,7 +75,7 @@ The goal is to generate synthetic images to augment small training datasets and 
 
 ---
 
-## 💻 Local Installation
+##  Local Installation
 
 ```bash
 # Clone the repository
@@ -98,7 +98,7 @@ Open the notebook `QGAN_BreastMNIST-1.ipynb` and follow the setup and execution 
 
 ---
 
-## 📝 Notebook Workflow
+##  Notebook Workflow
 
 1. Set up environment and check GPU availability
 2. Load and preprocess the BreastMNIST dataset
@@ -111,7 +111,7 @@ Open the notebook `QGAN_BreastMNIST-1.ipynb` and follow the setup and execution 
 
 ---
 
-## 🔬 Example Results
+##  Example Results
 
 * **Original (546 images)**: accuracy ≈ 73%, AUC ≈ 0.59
 * **Original + QGAN (846 images)**: accuracy ≈ 73%, AUC ≈ 0.58
@@ -119,7 +119,7 @@ Open the notebook `QGAN_BreastMNIST-1.ipynb` and follow the setup and execution 
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 
 ```
 QGAN_BreastMNIST-1.ipynb  # Main notebook
